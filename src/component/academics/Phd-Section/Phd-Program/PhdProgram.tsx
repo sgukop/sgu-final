@@ -186,6 +186,30 @@ const PhdProgram = () => {
           </a>
         </td>
       </tr>
+        <tr>
+        <td>13</td>
+        <td>SGUPET-2026 Merit List</td>
+        <td>
+          <span className="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">PDF</span>
+        </td>
+        <td>
+          <a href="https://manage-api.sguk.ac.in/api/assets/6b0d60cc3c4daa1d9206229d" target="_blank" rel="noopener noreferrer">
+            <i className="fa-solid fa-file-pdf text-red-500"></i>
+          </a>
+        </td>
+      </tr>
+        <tr>
+        <td>14</td>
+        <td>Schedule of RAC Meeting</td>
+        <td>
+          <span className="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">PDF</span>
+        </td>
+        <td>
+          <a href="https://manage-api.sguk.ac.in/api/assets/6b0d60993c4daa1d92062298" target="_blank" rel="noopener noreferrer">
+            <i className="fa-solid fa-file-pdf text-red-500"></i>
+          </a>
+        </td>
+      </tr>
        
     
         
