@@ -290,7 +290,7 @@ const PhdProgram = () => {
                     <th>No</th>
                     <th>Document Name</th>
                     <th>PDF</th>
-                   
+                   <th>Word</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -305,7 +305,7 @@ const PhdProgram = () => {
                     ["07","M.Pham.Dissertation Internal & External Evaluation Guidelines Research Track ","07_RP Dissertation Internal"],
                     ["08","M.Pham.Dissertation Internal & External Evaluation PG Industry Track ","08_IIP Dissertation Internal"],
                     ["09","MCA.Dissertation Internal & External Evaluation PG Industry Track ","09-MCA Dissertation Internal"],
-                    ["10","Application for Recognition as a Post Graduate Teacher ","Post Graduate Teacher "],
+                    ["10","Application for Recognition as a Post Graduate Teacher ","Post Graduate Teacher","Post Graduate Teacher"],
                   ].map(([no, name, pdfFile, wordFile]) => (
                     <tr key={no}>
                       <td>{no}</td>
@@ -315,7 +315,9 @@ const PhdProgram = () => {
                           <i className="fa-solid fa-file-pdf text-red-500"></i>
                         </a>
                       </td>
-                      <td>
+                      <td> <a href={`/assets/files/phd/${wordFile}.docx`} target="_blank" rel="noopener noreferrer">
+                          <i className="fa-solid fa-file-word text-blue-500"></i>
+                        </a>
                         
                       </td>
                     </tr>
