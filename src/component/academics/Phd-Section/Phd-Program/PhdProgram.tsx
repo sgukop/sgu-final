@@ -210,7 +210,18 @@ const PhdProgram = () => {
           </a>
         </td>
       </tr>
-       
+        <tr>
+        <td>15</td>
+        <td>Application Form for Ph.D. Supervisor</td>
+        <td>
+          <span className="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">PDF</span>
+        </td>
+        <td>
+          <a href="https://manage-api.sguk.ac.in/api/assets/6b0fd3173c4daa1d9206321a" target="_blank" rel="noopener noreferrer">
+            <i className="fa-solid fa-file-pdf text-red-500"></i>
+          </a>
+        </td>
+      </tr>
     
         
 
@@ -294,6 +305,7 @@ const PhdProgram = () => {
                     ["07","M.Pham.Dissertation Internal & External Evaluation Guidelines Research Track ","07_RP Dissertation Internal"],
                     ["08","M.Pham.Dissertation Internal & External Evaluation PG Industry Track ","08_IIP Dissertation Internal"],
                     ["09","MCA.Dissertation Internal & External Evaluation PG Industry Track ","09-MCA Dissertation Internal"],
+                    ["10","Application for Recognition as a Post Graduate Teacher ","Post Graduate Teacher "],
                   ].map(([no, name, pdfFile, wordFile]) => (
                     <tr key={no}>
                       <td>{no}</td>
