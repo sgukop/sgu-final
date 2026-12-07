@@ -14,6 +14,18 @@ const BCADeptAchievements = () => {
             data-target="#menu-navbar"
             data-offset="0"
           >
+            <div className="col-xl-4 col-lg-10">
+                    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+                        <div className="tl-8-course-img self-center">
+                            <img src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/BCA-dept/student-achievements/new-achievements/9.jpeg" alt="Activity Image"/>
+                        </div>
+                        <div className="tl-8-course-txt">
+                            <p className="dark-mode-white-color">BCA Graduant Mr. Rahul Mahadev Ingole, has achieved an extraordinary milestone by securing a scholarship worth ₹1.30 crore from the Government of Maharashtra, India, to pursue a Master of Computer Science at the University of Melbourne, Australia, through SAARTI, securing 3rd Rank in Maharashtra.
+He has also secured an opportunity to work as an Assistant Data Collector under Dr. Vardi Aarli, Director at the University of Melbourne, with a reported annual package of ₹20 lakh per annum.,</p>
+                        </div>
+                    </div>
+                </div>
+
             <div className="row g-3 g-lg-4">
                 <div className="col-xl-4 col-lg-10">
                     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
