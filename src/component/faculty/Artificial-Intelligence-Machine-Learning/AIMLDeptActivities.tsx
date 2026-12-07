@@ -18,6 +18,70 @@ const AIMLDeptActivities = () => {
             
           >
              <h3 className="tl-event-details-area-title">
+ Guru Pournima Program Organized by AIMLSA
+</h3>
+
+<div className="row g-3 g-lg-4 lift-content-center">
+
+  <div className="col-lg-4 col-md-6 col-10 col-xxs-12">
+    <div className="tl-9-blog">
+      <div className="tl-9-event-img">
+        <figure>
+          <img
+            src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIML/activities&achievements/10.png"
+            alt="Students at Capgemini Hackathon"
+          />
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  
+</div>
+ <h3 className="tl-event-details-area-title">
+  Computer Vision
+</h3>
+
+<div className="row g-3 g-lg-4 lift-content-center">
+
+  <div className="col-lg-4 col-md-6 col-10 col-xxs-12">
+    <div className="tl-9-blog">
+      <div className="tl-9-event-img">
+        <figure>
+          <img
+            src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIML/activities&achievements/11.png"
+            alt="Students at Capgemini Hackathon"
+          />
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  
+</div>
+            <h3 className="tl-event-details-area-title">
+  Data Structure Using Python
+</h3>
+
+<div className="row g-3 g-lg-4 lift-content-center">
+
+  <div className="col-lg-4 col-md-6 col-10 col-xxs-12">
+    <div className="tl-9-blog">
+      <div className="tl-9-event-img">
+        <figure>
+          <img
+            src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIML/activities&achievements/12.png"
+            alt="Students at Capgemini Hackathon"
+          />
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  
+</div>
+
+             <h3 className="tl-event-details-area-title">
   Student Achievement
 </h3>
 
