@@ -58,7 +58,7 @@ const PhdProgram = () => {
           <span className="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">DOCX</span>
         </td>
         <td>
-          <a href="https://manage-api.sguk.ac.in/api/assets/6abce19ef7f7f18b12974a51" target="_blank" rel="noopener noreferrer">
+          <a href="https://manage-api.sguk.ac.in/api/assets/6b163c59a108c86cccea602c" target="_blank" rel="noopener noreferrer">
             <i className="fa-solid fa-file-word text-blue-500"></i>
           </a>
         </td>
@@ -307,7 +307,7 @@ const PhdProgram = () => {
                     ["09","MCA.Dissertation Internal & External Evaluation PG Industry Track ","09-MCA Dissertation Internal"],
                     ["10","Application for Recognition as a Post Graduate Teacher ","Post Graduate Teacher","Post Graduate Teacher"],
                   ].map(([no, name, pdfFile, wordFile]) => (
-                    <tr key={no}>ffff
+                    <tr key={no}>
                       <td>{no}</td>
                       <td>{name}</td>
                       <td>
