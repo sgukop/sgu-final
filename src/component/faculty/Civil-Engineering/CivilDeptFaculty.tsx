@@ -34,7 +34,7 @@ const CivilDeptFaculty = () => {
                     </div> 
                                        
 
-                    {/*<div className="col-md-12 col-lg-4 col-xxs-12 col-10">
+                    <div className="col-md-12 col-lg-4 col-xxs-12 col-10">
                         <div className="tl-1-course-new">
                             <div className="tl-1-course-img-new">
                                 <img src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/faculty-profile-photos/civil/3. Dr. SACHIN PATIL.jpg" alt="Faculty Image"/>
@@ -46,8 +46,7 @@ const CivilDeptFaculty = () => {
                                 <Link href="https://manage-api.sguk.ac.in/api/assets/674ecb764b17e19d8f3616d5" rel="noopener noreferrer" target="_blank" className="tl-3-def-btn"> Profile </Link>
                             </div>
                         </div>
-                    </div> */}
-
+                    </div> 
                     
                     <div className="col-md-12 col-lg-4 col-xxs-12 col-10">
                         <div className="tl-1-course-new">
