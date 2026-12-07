@@ -3,6 +3,22 @@ import NavLinks from "./Navlinks";
 import MenuList from "../Reusable-components/MenuList";
 
 const BCADeptActivities = () => {
+  const casa = [
+    {
+      imgSrc: "https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/BCA-dept/activities/guest-lecture-orangeIT/7.png",
+    },
+    {
+      imgSrc: "https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/BCA-dept/activities/guest-lecture-orangeIT/8.png",
+    },
+]
+   const Techno = [
+    {
+      imgSrc: "https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/BCA-dept/activities/guest-lecture-orangeIT/5.png",
+    },
+    {
+      imgSrc: "https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/BCA-dept/activities/guest-lecture-orangeIT/6.png",
+    },
+]
   const guestlectureorangeit = [
     {
       imgSrc: "https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/BCA-dept/activities/guest-lecture-orangeIT/image1.jpeg",
@@ -296,6 +312,34 @@ const parentmeet = [
             data-target="#menu-navbar"
             data-offset="0"
           >
+            <div className="tl-11-section-heading">
+              <h2 className="tl-11-section-title">Inauguration Ceremony of Department Student Association (CASA) and TechBridge Community </h2>
+          </div>
+          <div className="row tl-7-classes-row">
+              {casa.map((activityItems1, index) => (
+                <div className="col-lg-4 col-sm-6 rounded-[20px]" key={index}>
+                  <div className="tl-7-class">
+                    <div className="tl-7-class-img">
+                      <img src={activityItems1.imgSrc} alt="Activities Images" />
+                    </div>
+                    
+                  </div>
+                </div>
+              ))}
+             <div className="tl-11-section-heading">
+              <h2 className="tl-11-section-title">TECHNO BLAST 2.0 Date: 28th September 2026</h2>
+          </div>
+          <div className="row tl-7-classes-row">
+              {Techno.map((activityItems1, index) => (
+                <div className="col-lg-4 col-sm-6 rounded-[20px]" key={index}>
+                  <div className="tl-7-class">
+                    <div className="tl-7-class-img">
+                      <img src={activityItems1.imgSrc} alt="Activities Images" />
+                    </div>
+                    
+                  </div>
+                </div>
+              ))}
           <div className="tl-11-section-heading">
               <h2 className="tl-11-section-title">Departmental Convocation Ceremony</h2>
           </div>
@@ -868,7 +912,7 @@ const parentmeet = [
             </div>
           </div>
         </div>
-        
+        </div>
       </section>
     </>
   );

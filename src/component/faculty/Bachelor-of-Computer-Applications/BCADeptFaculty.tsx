@@ -207,7 +207,7 @@ const BCADeptFaculty = () => {
                             </div>
 
                             <div className="tl-1-course-txt">
-                                <h4 className="tl-1-course-title-new mt-30">Ms. Nandita  Dnyaneshwar Jadhav</h4>
+                                <h4 className="tl-1-course-title-new mt-30">Ms.Nandita Dnyaneshwar Jadhav</h4>
                                 <p className="tl-1-course-author-new dark-mode-white-color">Assistant Professor</p>
                                 <Link href="#" rel="noopener noreferrer" target="_blank" className="tl-3-def-btn"> Profile </Link>
                             </div>
@@ -220,7 +220,7 @@ const BCADeptFaculty = () => {
                             </div>
 
                             <div className="tl-1-course-txt">
-                                <h4 className="tl-1-course-title-new mt-30">Mrs. Seema Shrenik ambhushete</h4>
+                                <h4 className="tl-1-course-title-new mt-30">Mrs. Seema Shrenik Shambhushete</h4>
                                 <p className="tl-1-course-author-new dark-mode-white-color">Assistant Professor</p>
                                 <Link href="#" rel="noopener noreferrer" target="_blank" className="tl-3-def-btn"> Profile </Link>
                             </div>
