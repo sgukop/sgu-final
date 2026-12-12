@@ -30,50 +30,68 @@ const ChemicalDeptAchievements = () => {
                 </h3>
               </div>
             </div>
+{/* Students Achievement Images */}
+<div className="row mt-10 mb-30 align-items-stretch">
 
-            {/* Students Achievement Images */}
-            <div className="row mt-10 mb-30 align-items-center">
+  {/* First Image */}
+  <div className="col-lg-6 col-md-6 col-sm-6 mb-3">
+    <div
+      className="tl-8-course"
+      style={{
+        border: "3px solid #2563eb",
+        borderRadius: "12px",
+        padding: "10px",
+        backgroundColor: "#eaf2ff",
+        boxShadow: "0 4px 12px rgba(37, 99, 235, 0.15)",
+        height: "100%"
+      }}
+    >
+      <div className="tl-8-course-img text-center">
+        <img
+          src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/chemical-sciences-dept/achievements/10.jpeg"
+          alt="Students Achievement 1"
+          style={{
+            width: "100%",
+            height: "350px",
+            objectFit: "contain",
+            display: "block",
+            margin: "0 auto"
+          }}
+        />
+      </div>
+    </div>
+  </div>
 
-              {/* First Image */}
-              <div className="col-lg-6 col-md-6 col-sm-12 mb-3">
-                <div className="tl-8-course">
-                  <div className="tl-8-course-img text-center">
-                    <img
-                      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/chemical-sciences-dept/achievements/10.jpeg"
-                      alt="Students Achievement 1"
-                      style={{
-                        width: "100%",
-                        height: "350px",
-                        objectFit: "contain",
-                        display: "block",
-                        margin: "0 auto"
-                      }}
-                    />
-                  </div>
-                </div>
-              </div>
+  {/* Second Image */}
+  <div className="col-lg-6 col-md-6 col-sm-6 mb-3">
+    <div
+      className="tl-8-course"
+      style={{
+        border: "3px solid #2563eb",
+        borderRadius: "12px",
+        padding: "10px",
+        backgroundColor: "#eaf2ff",
+        boxShadow: "0 4px 12px rgba(37, 99, 235, 0.15)",
+        height: "100%"
+      }}
+    >
+      <div className="tl-8-course-img text-center">
+        <img
+          src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/chemical-sciences-dept/achievements/11.jpeg"
+          alt="Students Achievement 2"
+          style={{
+            width: "100%",
+            height: "350px",
+            objectFit: "contain",
+            display: "block",
+            margin: "0 auto"
+          }}
+        />
+      </div>
+    </div>
+  </div>
 
-              {/* Second Image */}
-              <div className="col-lg-6 col-md-6 col-sm-12 mb-3">
-                <div className="tl-8-course">
-                  <div className="tl-8-course-img text-center">
-                    <img
-                      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/chemical-sciences-dept/achievements/11.jpeg"
-                      alt="Students Achievement 2"
-                      style={{
-                        width: "100%",
-                        height: "350px",
-                        objectFit: "contain",
-                        display: "block",
-                        margin: "0 auto"
-                      }}
-                    />
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
+</div>
             {/* Faculty / Students Achievements */}
             <div className="tl-11-section-heading">
               <h2 className="tl-11-section-title">
