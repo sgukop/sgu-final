@@ -1887,10 +1887,10 @@ const MobileNavSection = () => {
               isDropdownOpen.events ? "d-block" : "d-none"
             }`}
           >
-             {/* <li>
-                  <NavLink href="/icctvb2025">International Conference on CCTVB2025</NavLink>
-            </li>
              <li>
+                  <NavLink href="/icctvb2025">West Zone Inter-University Basketball Tournament (Womens)</NavLink>
+            </li>
+             {/*<li>
                   <NavLink href="/icsshfe2026">International Conference ICSHFSE 2026</NavLink>
             </li>
             <li>
