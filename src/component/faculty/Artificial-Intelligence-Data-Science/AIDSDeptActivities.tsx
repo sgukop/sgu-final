@@ -20,6 +20,372 @@ const AIDSDeptActivities = () => {
             data-offset="0"
           >
             {/* Orientation */}
+<div className="tl-11-section-heading">
+  <h2 className="tl-11-section-title">AgriDrone Workshop</h2>
+</div>
+
+<div className="row g-xl-4 g-3">
+
+  {/* Image 1 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/AgriDrone Workshop/AgriDrone_01.jpg"
+      alt="AgriDrone Workshop1"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 2 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/AgriDrone Workshop/AgriDrone_02.jpg"
+      alt="AgriDrone Workshop2"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 3 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/AgriDrone Workshop/AgriDrone_03.jpg"
+      alt="AgriDrone Workshop3"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Description */}
+  <div className="col-xl-12 col-lg-12">
+    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+      <div className="tl-8-course-txt">
+        <h4 className="achievements-title">
+         
+        </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+{/* Orientation */}
+<div className="tl-11-section-heading">
+  <h2 className="tl-11-section-title">Autonomous Mobility</h2>
+</div>
+
+<div className="row g-xl-4 g-3">
+
+  {/* Image 1 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Autonomous Mobility/Autonomous_Mobility_101_01.jpg"
+      alt="Autonomous Mobility1"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 2 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Autonomous Mobility/Autonomous_Mobility_101_02.jpg"
+      alt="Autonomous Mobility2"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 3 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Autonomous Mobility/Autonomous_Mobility_101_03.jpg"
+      alt="Autonomous Mobility3"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Description */}
+  <div className="col-xl-12 col-lg-12">
+    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+      <div className="tl-8-course-txt">
+        <h4 className="achievements-title">
+         
+        </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+{/* Orientation */}
+<div className="tl-11-section-heading">
+  <h2 className="tl-11-section-title">Ganesh Chaturthi</h2>
+</div>
+
+<div className="row g-xl-4 g-3">
+
+  {/* Image 1 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Ganesh Chaturthi/Ganesh_Chaturthi_01.jpg"
+      alt="Ganesh Chaturthi1"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 2 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Ganesh Chaturthi/Ganesh_Chaturthi_02.jpg"
+      alt="Ganesh Chaturthi2"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 3 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Ganesh Chaturthi/Ganesh_Chaturthi_03.jpg"
+      alt="Ganesh Chaturthi3"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Description */}
+  <div className="col-xl-12 col-lg-12">
+    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+      <div className="tl-8-course-txt">
+        <h4 className="achievements-title">
+         
+        </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+{/* Orientation */}
+<div className="tl-11-section-heading">
+  <h2 className="tl-11-section-title">Freshers Party</h2>
+</div>
+
+<div className="row g-xl-4 g-3">
+
+  {/* Image 1 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Freshers Party/Freshers_Party_01.jpg"
+      alt="Freshers Party1"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 2 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Freshers Party/Freshers_Party_02.jpg"
+      alt="Freshers Party2"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 3 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Freshers Party/Freshers_Party_03.jpg"
+      alt="Freshers Party3"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Description */}
+  <div className="col-xl-12 col-lg-12">
+    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+      <div className="tl-8-course-txt">
+        <h4 className="achievements-title">
+         
+        </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+{/* Orientation */}
+<div className="tl-11-section-heading">
+  <h2 className="tl-11-section-title">Clutch Event</h2>
+</div>
+
+<div className="row g-xl-4 g-3">
+
+  {/* Image 1 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Clutch Event/Clutch_03.jpg"
+      alt="Clutch Event1"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 2 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Clutch Event/Clutch_04.jpg"
+      alt="Clutch Event2"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 3 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Clutch Event/Clutch_07.jpg"
+      alt="Clutch Event3"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Description */}
+  <div className="col-xl-12 col-lg-12">
+    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+      <div className="tl-8-course-txt">
+        <h4 className="achievements-title">
+         
+        </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+{/* Orientation */}
+<div className="tl-11-section-heading">
+  <h2 className="tl-11-section-title">Eureka</h2>
+</div>
+
+<div className="row g-xl-4 g-3">
+
+  {/* Image 1 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Eureka/Eureka_01.jpg"
+      alt="Eureka1"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 2 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Eureka/Eureka_04.jpg"
+      alt="Eureka2"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Image 3 */}
+  <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+    <img
+      src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/AIDS/Activities/Eureka/Eureka_06.jpg"
+      alt="Eureka3"
+      className="img-fluid rounded-[20px]"
+      style={{
+        width: "100%",
+        height: "280px",
+        objectFit: "cover"
+      }}
+    />
+  </div>
+
+  {/* Description */}
+  <div className="col-xl-12 col-lg-12">
+    <div className="tl-8-course flex flex-col rounded-[20px] h-full">
+      <div className="tl-8-course-txt">
+        <h4 className="achievements-title">
+         
+        </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+            {/* Orientation */}
             <div className="tl-11-section-heading">
               <h2 className="tl-11-section-title">Orientation Day</h2>
             </div>
