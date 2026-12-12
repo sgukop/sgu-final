@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const ICCTVBPage = () => {
   return (
     <Layout5>
-        <BreadcrumbSection title='About international conference ' style=''/>
+        <BreadcrumbSection title='West Zone Inter-University Basketball Tournament (Womens)' style=''/>
         <ICCTVB />
        {/* <PricingSection/>
         <CtaSection4 style='tl-8-cta-inner'/> */}
