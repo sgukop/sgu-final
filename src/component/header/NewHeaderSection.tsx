@@ -382,7 +382,7 @@ const NewHeaderSection = () => {
       <a href="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/admission-open/01.jpeg" target="_blank" className="text-[#800000] text-bold hover:text-[#212f64] mr-6">Brand Of Kolhapur </a>
     
 <sup><img src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/new-icon-image.gif"/></sup>
-      <a href="https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5" target="_blank" className="text-[#800000] text-bold hover:text-[#212f64] mr-6">West Zone Inter-University Basketball Tournament (Womens) </a>
+      <a href="https://manage-api.sguk.ac.in/api/assets/6b1d410bc7b1dabd468c6234" target="_blank" className="text-[#800000] text-bold hover:text-[#212f64] mr-6">West Zone Inter-University Basketball Tournament (Womens) </a>
     
     
     
