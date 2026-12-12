@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 
 const ICCTVB2025 = () => {
   useEffect(() => {
-    window.location.href = 'https://example.com';
+    window.location.href = "https://sgu-university.s3.ap-south-1.amazonaws.com/sguassets/6a1ec367ffff2a3dbc028b30.pdf"
   }, []);
 
   return null;
