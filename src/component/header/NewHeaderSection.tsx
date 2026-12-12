@@ -38,23 +38,23 @@ const NewHeaderSection = () => {
       </Script>
       <meta name="google-site-verification" content="GxwsG06HAefi2nLkir4k_hQ7JpXzX1qf7bhtGnhWCEk" />
                 {/* --- POPUP MODAL START --- */}
-            {/*{pathname === "/" && isPopupOpen && (
+           {pathname === "/" && isPopupOpen && (
                 <div className="fixed inset-0 z-[9999] flex items-center justify-center  bg-opacity-60 backdrop-blur-sm">
 
-                    <div className="relative max-w-[90%] max-h-[90vh] bg-white p-2 rounded-lg shadow-2xl"> */}
+                    <div className="relative max-w-[90%] max-h-[90vh] bg-white p-2 rounded-lg shadow-2xl"> 
 
                         {/* Close Button */}
-                     {/*<button
+                     <button
                             onClick={() => setIsPopupOpen(false)}
                             className="absolute -top-4 -right-4 bg-[#f26122] text-white rounded-full w-8 h-8 flex items-center justify-center font-bold hover:bg-[#212f64] transition-colors shadow-md z-[10000]"
                         >
                             ✕
-                        </button>*/}
+                        </button>
 
                         {/* Popup Image */}
-                      {/*<div className="flex justify-center items-center w-full">
+                      <div className="flex justify-center items-center w-full">
                       <iframe
-                         src="https://www.youtube.com/embed/HVNLKj14lSA"
+                         src="https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5"
                          
                           className="w-[1250px] h-[750px] max-w-full border-0"
                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -63,7 +63,7 @@ const NewHeaderSection = () => {
                      </div>
                     </div>
                 </div>
-            )}*/}
+            )}
             {/* --- POPUP MODAL END --- */} 
             
         
@@ -376,7 +376,7 @@ const NewHeaderSection = () => {
       <a href="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/admission-open/01.jpeg" target="_blank" className="text-[#800000] text-bold hover:text-[#212f64] mr-6">Brand Of Kolhapur </a>
     
 <sup><img src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/new-icon-image.gif"/></sup>
-      <a href="#" target="_blank" className="text-[#800000] text-bold hover:text-[#212f64] mr-6">West Zone Inter-University Basketball Tournament (Womens) </a>
+      <a href="https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5" target="_blank" className="text-[#800000] text-bold hover:text-[#212f64] mr-6">West Zone Inter-University Basketball Tournament (Womens) </a>
     
     
     

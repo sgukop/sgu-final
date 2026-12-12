@@ -6,7 +6,7 @@ import { useEffect } from 'react';
 const ICCTVB2025 = () => {
   useEffect(() => {
     window.location.replace(
-      "https://sgu-university.s3.ap-south-1.amazonaws.com/sguassets/6a1ec367ffff2a3dbc028b30.pdf"
+      "https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5"
     );
   }, []);
 
