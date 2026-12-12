@@ -21,7 +21,7 @@ const AIDSDeptActivities = () => {
           >
             {/* Orientation */}
 <div className="tl-11-section-heading">
-  <h2 className="tl-11-section-title">AgriDrone Workshop</h2>
+  <h2 className="tl-11-section-title">AgriDrone - Precision Agriculture with Autonomous Drones</h2>
 </div>
 
 <div className="row g-xl-4 g-3">
@@ -73,7 +73,7 @@ const AIDSDeptActivities = () => {
     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
       <div className="tl-8-course-txt">
         <h4 className="achievements-title">
-         
+         Students learned aerial mapping, waypoint-based flight planning and crop-health imaging, with hands-on drone simulation using PX4, Gazebo and QGroundControl.
         </h4>
       </div>
     </div>
@@ -134,7 +134,7 @@ const AIDSDeptActivities = () => {
     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
       <div className="tl-8-course-txt">
         <h4 className="achievements-title">
-         
+         An introduction for 1st year students to how vehicles and robots sense their surroundings, plan a path and move on their own, from cameras and LiDAR to self-driving applications.
         </h4>
       </div>
     </div>
@@ -195,7 +195,7 @@ const AIDSDeptActivities = () => {
     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
       <div className="tl-8-course-txt">
         <h4 className="achievements-title">
-         
+         Students of both years came together to celebrate the festival, strengthening the bond between the 1st and 2nd year batches.
         </h4>
       </div>
     </div>
@@ -256,7 +256,7 @@ const AIDSDeptActivities = () => {
     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
       <div className="tl-8-course-txt">
         <h4 className="achievements-title">
-         
+         The department welcomed new students with an open-air evening of dance and singing performances, fun activities and interactive sessions for both years.
         </h4>
       </div>
     </div>
@@ -265,7 +265,7 @@ const AIDSDeptActivities = () => {
 </div>
 {/* Orientation */}
 <div className="tl-11-section-heading">
-  <h2 className="tl-11-section-title">Clutch Event</h2>
+  <h2 className="tl-11-section-title">Clutch Event: Free Fire & BGMI Tournament</h2>
 </div>
 
 <div className="row g-xl-4 g-3">
@@ -317,7 +317,7 @@ const AIDSDeptActivities = () => {
     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
       <div className="tl-8-course-txt">
         <h4 className="achievements-title">
-         
+         An esports tournament for students of both years featuring Free Fire and BGMI, with competitive team play and a lively campus atmosphere.
         </h4>
       </div>
     </div>
@@ -326,7 +326,7 @@ const AIDSDeptActivities = () => {
 </div>
 {/* Orientation */}
 <div className="tl-11-section-heading">
-  <h2 className="tl-11-section-title">Eureka</h2>
+  <h2 className="tl-11-section-title">Eureka! Startup Pitching Competition (E-Cell)</h2>
 </div>
 
 <div className="row g-xl-4 g-3">
@@ -378,7 +378,7 @@ const AIDSDeptActivities = () => {
     <div className="tl-8-course flex flex-col rounded-[20px] h-full">
       <div className="tl-8-course-txt">
         <h4 className="achievements-title">
-         
+         Organised by the E-Cell and conducted by AI&DS students, participants pitched startup ideas to a judging panel for expert feedback and a chance to progress to the next stage of Eureka!, associated with E-Cell IIT Bombay
         </h4>
       </div>
     </div>
