@@ -51,20 +51,26 @@ const NewHeaderSection = () => {
                             ✕
                         </button>
 
-                        {/* Popup Image */}
-                      <div className="flex justify-center items-center w-full">
-                      <iframe
-                         src="https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5"
-                         
-                          className="w-[1250px] h-[750px] max-w-full border-0"
-                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                           allowFullScreen
-                       ></iframe>
-                     </div>
-                    </div>
-                </div>
-            )}
-            {/* --- POPUP MODAL END --- */} 
+                       {/* Popup Image */}
+<div className="flex justify-center items-center w-full h-full">
+  <iframe
+    src="https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5"
+    title="Popup Image"
+    className="w-full h-[90vh] max-w-full border-0"
+    style={{
+      width: "100%",
+      height: "90vh",
+      display: "block",
+      border: "none",
+    }}
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+  />
+</div>
+</div>
+</div>
+)}
+{/* --- POPUP MODAL END --- */}
             
         
         <div className="w-full">
