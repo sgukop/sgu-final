@@ -8,6 +8,14 @@ const AcademicCalendar = () => {
                 <div className="col-lg-12">
                     <h2 className="universityobject-heading dark-mode-white-color py-4 rounded-tl-[40px] rounded-br-[40px] w-fit px-8 bg-[#4f70b6] font-bold text-white mx-auto mb-50">Academic Calendar</h2>
                        <div className="tl-event-details-left">
+                        <h3 className="tl-event-details-area-title text-[#4f70b6]">Academic Calendar A.Y 2026-27(Revised)</h3>
+                        <div className="tl-event-details-key-content tl-event-details-area">
+                               <ul className="tl-event-details-key-content-list phd-container">
+                                    <li><a rel="noopener noreferrer" className="dark-mode-white-color" target="_blank" href="https://manage-api.sguk.ac.in/api/assets/6b2a43e3c7b1dabd468ca8ba">Academic Calendar A.Y 2026-27(Revised)<i className="fa-regular fa-arrow-right-long"></i></a></li>
+                                    </ul>
+                        </div>
+                    </div>
+                    <div className="tl-event-details-left">
                         <h3 className="tl-event-details-area-title text-[#4f70b6]">Academic Calendar A.Y 2026-27</h3>
                         <div className="tl-event-details-key-content tl-event-details-area">
                                <ul className="tl-event-details-key-content-list phd-container">
