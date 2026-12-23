@@ -4,7 +4,7 @@ import React from "react";
 import Table from "react-bootstrap/Table";
 
 const results = [
-  {
+  {/*{
     date: "17-07-2026",
     title: "Result Declaration Summer-2026 Design",
     link: "https://manage-api.sguk.ac.in/api/assets/6a59ecc66134c4211ee481c9",
@@ -93,12 +93,12 @@ const results = [
     date: "01-06-2026",
     title: "M.Pharm",
     link: "https://manage-api.sguk.ac.in/api/assets/6a44f095634f29742167a4e4",
-  },
+  },*/}
 ];
 
 const ExamResult = () => {
   return (
-    <div className="tl-staff-profile pt-100 pb-100">
+    {/*<div className="tl-staff-profile pt-100 pb-100">
       <div className="container">
         <h2 className="tl-9-section-title py-4 rounded-tl-[40px] rounded-br-[40px] w-fit px-8 bg-[#4f70b6] font-bold text-white mx-auto mb-50">
           Examination Results Notice
@@ -154,7 +154,7 @@ const ExamResult = () => {
           </Table>
         </div>
       </div>
-    </div>
+    </div>*/}
   );
 };
 

@@ -4,7 +4,7 @@ import React from "react";
 const ExamTimeTable = () => {
 
   const examData = [
-    { name: "CIRCULAR 15-5-2026", link: "https://manage-api.sguk.ac.in/api/assets/6a0ed0a11125cf338030924d" },
+   {/*} { name: "CIRCULAR 15-5-2026", link: "https://manage-api.sguk.ac.in/api/assets/6a0ed0a11125cf338030924d" },
     { name: "CIRCULAR 21-5-2026", link: "https://manage-api.sguk.ac.in/api/assets/6a0ed0851125cf3380309246" },
     { name: "M Tech Aero Time Table S 26", link: "https://manage-api.sguk.ac.in/api/assets/69fadd32ac9a0b02a5b20778" },
     { name: "M Tech AIML AIDS Time Table S 26", link: "https://manage-api.sguk.ac.in/api/assets/69fadd5cac9a0b02a5b2077d" },
@@ -36,7 +36,7 @@ const ExamTimeTable = () => {
     { name: "Electrical Time Table S-2026", link: "https://manage-api.sguk.ac.in/api/assets/69fae78cac9a0b02a5b20816" },
     { name: "FST Time Table S 26", link: "https://manage-api.sguk.ac.in/api/assets/69fae828ac9a0b02a5b2081b" },
     { name: "M Sc Chemistry Time Table S 26", link: "https://manage-api.sguk.ac.in/api/assets/69fae839ac9a0b02a5b20820" },
-    { name: "M Sc Physics Time Table S 26", link: "https://manage-api.sguk.ac.in/api/assets/69fae85eac9a0b02a5b20825" },
+    { name: "M Sc Physics Time Table S 26", link: "https://manage-api.sguk.ac.in/api/assets/69fae85eac9a0b02a5b20825" },*/}
   ];
 
   return (
@@ -49,7 +49,7 @@ const ExamTimeTable = () => {
         </h2>
 
         {/* Table */}
-        <div className="flex justify-center">
+        {/*<div className="flex justify-center">
           <div className="w-full max-w-5xl overflow-x-auto">
 
             <table className="table table-bordered table-striped w-full table-fixed">
@@ -92,7 +92,7 @@ const ExamTimeTable = () => {
             </table>
 
           </div>
-        </div>
+        </div>*/}
 
       </div>
     </div>
