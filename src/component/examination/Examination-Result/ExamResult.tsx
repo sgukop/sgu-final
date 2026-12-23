@@ -98,7 +98,7 @@ const results = [
 
 const ExamResult = () => {
   return (
-    {/*<div className="tl-staff-profile pt-100 pb-100">
+    <div className="tl-staff-profile pt-100 pb-100">
       <div className="container">
         <h2 className="tl-9-section-title py-4 rounded-tl-[40px] rounded-br-[40px] w-fit px-8 bg-[#4f70b6] font-bold text-white mx-auto mb-50">
           Examination Results Notice
@@ -109,7 +109,7 @@ const ExamResult = () => {
             Result Declaration Notice
           </h3>
 
-          <Table bordered hover responsive className="governing-table">
+          {/*<Table bordered hover responsive className="governing-table">
             <thead>
               <tr>
                 <th >Date</th>
@@ -151,10 +151,10 @@ const ExamResult = () => {
                 </tr>
               ))}
             </tbody>
-          </Table>
+          </Table>*/}
         </div>
       </div>
-    </div>*/}
+    </div>
   );
 };
 
