@@ -17,7 +17,7 @@ const AcademicCalendar = () => {
         <ul className="tl-event-details-key-content-list phd-container mb-3">
             <li>
                 <a rel="noopener noreferrer" className="dark-mode-white-color" target="_blank"
-                    href="https://manage-api.sguk.ac.in/api/assets/6b2a43e3c7b1dabd468ca8ba"> Academic Calendar A.Y 2026-27 (Revised)<i className="fa-regular fa-arrow-right-long"></i>
+                    href="https://manage-api.sguk.ac.in/api/assets/6b2b6926d40b7c4a8a6e2949"> Academic Calendar A.Y.2026-27 (Revised)<i className="fa-regular fa-arrow-right-long"></i>
                 </a>
             </li>
         </ul>
@@ -25,14 +25,14 @@ const AcademicCalendar = () => {
         <ul className="tl-event-details-key-content-list phd-container">
             <li>
                 <a rel="noopener noreferrer" className="dark-mode-white-color" target="_blank"
-                    href="https://manage-api.sguk.ac.in/api/assets/6a03044ca93e8415504a4e07"> Academic Calendar A.Y 2026-27<i className="fa-regular fa-arrow-right-long"></i>
+                    href="https://manage-api.sguk.ac.in/api/assets/6a03044ca93e8415504a4e07"> Academic Calendar A.Y.2026-27<i className="fa-regular fa-arrow-right-long"></i>
                 </a>
             </li>
                         </ul>
                         </div>
                     </div>
                     <div className="tl-event-details-left">
-                        <h3 className="tl-event-details-area-title text-[#4f70b6]">Academic Calendar A.Y 2025-26</h3>
+                        <h3 className="tl-event-details-area-title text-[#4f70b6]">Academic Calendar A.Y.2025-26</h3>
                         <div className="tl-event-details-key-content tl-event-details-area">
                                <ul className="tl-event-details-key-content-list phd-container">
                                     <li><a rel="noopener noreferrer" className="dark-mode-white-color" target="_blank" href="https://manage-api.sguk.ac.in/api/assets/69526dd9bd59ae98aaf66a28">Academic Calendar A.Y 2025-26<i className="fa-regular fa-arrow-right-long"></i></a></li>
