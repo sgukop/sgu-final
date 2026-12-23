@@ -10,7 +10,7 @@ const AcademicCalendar = () => {
                        
                     <div className="tl-event-details-left">
     <h3 className="tl-event-details-area-title text-[#4f70b6]">
-        Academic Calendar A.Y 2026-27
+        Academic Calendar A.Y.2026-27
     </h3>
 
     <div className="tl-event-details-key-content tl-event-details-area">
