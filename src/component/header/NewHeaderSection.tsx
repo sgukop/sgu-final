@@ -37,41 +37,34 @@ const NewHeaderSection = () => {
         `}
       </Script>
       <meta name="google-site-verification" content="GxwsG06HAefi2nLkir4k_hQ7JpXzX1qf7bhtGnhWCEk" />
-                {/* --- POPUP MODAL START --- */}
-           {/*{pathname === "/" && isPopupOpen && (
-                <div className="fixed inset-0 z-[9999] flex items-center justify-center  bg-opacity-60 backdrop-blur-sm">
+               
+        {/* --- POPUP MODAL START --- */}
+                {pathname === "/" && isPopupOpen && (
+           <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
 
-                    <div className="relative max-w-[90%] max-h-[90vh] bg-white p-2 rounded-lg shadow-2xl"> */}
+      {/* Popup Container */}
+           <div className="relative flex items-center justify-center w-full max-w-5xl max-h-[90vh]">
 
-                        {/* Close Button */}
-                     {/*<button
-                            onClick={() => setIsPopupOpen(false)}
-                            className="absolute -top-4 -right-4 bg-[#f26122] text-white rounded-full w-8 h-8 flex items-center justify-center font-bold hover:bg-[#212f64] transition-colors shadow-md z-[10000]"
-                        >
-                            ✕
-                        </button>*/}
+      {/* Close Button */}
+      <button
+        onClick={() => setIsPopupOpen(false)}
+        className="absolute -top-3 -right-3 z-[10000] bg-[#f26122] text-white rounded-full w-9 h-9 flex items-center justify-center font-bold hover:bg-[#212f64] transition-colors shadow-md"
+      >
+        ✕
+        </button>
 
-                       {/* Popup Image */}
-                    {/*<div className="flex justify-center items-center w-full h-full">
-  <iframe
-    src="https://manage-api.sguk.ac.in/api/assets/6b1d37fec7b1dabd468c61f5"
-    title="Popup Image"
-    className="w-full h-[90vh] max-w-full border-0"
-    style={{
-      width: "100%",
-      height: "90vh",
-      display: "block",
-      border: "none",
-    }}
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-  />
-</div>
-</div>
-</div>
-)}*/}
-{/* --- POPUP MODAL END --- */}
-            
+      {/* Popup Image */}
+      <img
+        src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/new-logo/1.jpeg"
+        alt="SGU Popup"
+        className="block max-w-full max-h-[85vh] w-auto h-auto object-contain rounded-lg shadow-2xl"
+      />
+
+       </div>
+       </div>
+      )}
+          {/* --- POPUP MODAL END --- */}
+  
         
         <div className="w-full">
             <img
