@@ -51,7 +51,7 @@ const ICCTVB2025 = () => {
             className="block"
           >
             <img
-              src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/academic-brochure-image/2.png"
+              src="https://sgukopbucket.s3.ap-south-1.amazonaws.com/images/academic-brochure-image/2.jpeg"
               alt="AIU Brochure"
               className="w-full h-auto object-contain"
             />
